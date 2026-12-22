@@ -1,0 +1,22 @@
+[project]
+name = "caveauai_connect"
+authors = [
+    { name = "Blue Note Logic Inc", email = "ops@bluenotelogic.com" }
+]
+description = "caveauAI tools for Frappe Flow: cited knowledge search, compliance checks and caveauAI Loops proposals."
+requires-python = ">=3.10"
+readme = "README.md"
+license = { text = "MIT" }
+dynamic = ["version"]
+dependencies = []
+
+[build-system]
+requires = ["flit_core >=3.4,<4"]
+build-backend = "flit_core.buildapi"
+
+[tool.bench.frappe-dependencies]
+frappe = ">=16.60.0,<17.0.0"
+
+[tool.ruff]
+line-length = 110
+target-version = "py310"

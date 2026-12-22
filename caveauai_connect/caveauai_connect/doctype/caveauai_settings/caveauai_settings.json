@@ -1,0 +1,58 @@
+{
+ "actions": [],
+ "allow_rename": 0,
+ "creation": "2026-12-19 00:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "enabled",
+  "base_url",
+  "token",
+  "allowed_roles"
+ ],
+ "fields": [
+  {
+   "default": "0",
+   "fieldname": "enabled",
+   "fieldtype": "Check",
+   "label": "Enabled"
+  },
+  {
+   "description": "The caveauAI address, https only, without a path. Example: https://ai.example.com",
+   "fieldname": "base_url",
+   "fieldtype": "Data",
+   "label": "caveauAI Address"
+  },
+  {
+   "description": "Paste the key you created on caveauAI's Loops page: it starts with mcp_ and is 52 characters long. Check that your browser did not fill in a saved password here.",
+   "fieldname": "token",
+   "fieldtype": "Password",
+   "label": "caveauAI Key"
+  },
+  {
+   "default": "System Manager\nAccounts Manager",
+   "description": "Roles that may use the caveauAI tools in the AI chat, one per line.",
+   "fieldname": "allowed_roles",
+   "fieldtype": "Small Text",
+   "label": "Allowed Roles"
+  }
+ ],
+ "issingle": 1,
+ "links": [],
+ "modified": "2026-12-19 00:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "caveauAI Connect",
+ "name": "caveauAI Settings",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "read": 1,
+   "role": "System Manager",
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
