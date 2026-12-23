@@ -45,4 +45,9 @@ a caveauAI key starts with `mcp_` and is 52 characters long, and caveauAI Settin
 `python3 -I -B tests/harness.py .` loads the real modules against small fakes of `frappe`, `frappe.flow`
 and `requests` (no bench, no network). CI runs it on Python 3.10 to 3.12.
 
+## Licence and trademarks
+
 License: MIT. Copyright (c) 2026 Blue Note Logic Inc.
+
+Works with the Frappe Framework (MIT) and ERPNext (GPL-3.0). Frappe and ERPNext are trademarks of Frappe Technologies
+Pvt. Ltd. caveauAI Connect is made by Blue Note Logic Inc and is not affiliated with or endorsed by Frappe Technologies.
